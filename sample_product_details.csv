@@ -1,0 +1,4 @@
+asin,url,keyword,page,brand,price,list_price,rating,review_count,bought_past_month,best_sellers_rank,availability,sold_by,category
+B001,https://www.amazon.com/dp/B001,furniture dolly,1,VEVOR,$24.99,$32.99,4.5,1234,2K+ bought in past month,#1234 in Furniture Dollies,In Stock,Sold by VEVOR,Tools & Home Improvement > Dollies
+B002,https://www.amazon.com/dp/B002,furniture dolly,1,MaxxHaul,$19.99,,4.0,500,,#2345 in Furniture Dollies,In Stock,Sold by MaxxHaul,Tools & Home Improvement > Dollies
+B003,https://www.amazon.com/dp/B003,furniture dolly,1,Cosco,$39.99,$49.99,4.2,800,1K+ bought in past month,#987 in Furniture Dollies,In Stock,Sold by Cosco,Tools & Home Improvement > Dollies
